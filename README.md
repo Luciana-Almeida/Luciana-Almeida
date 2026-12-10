@@ -8,7 +8,7 @@
 
 Sou formada em Direito, passei por UX Design e Gestão de Projetos e hoje construo soluções de dados e IA para problemas jurídicos reais. Entendo o processo judicial por dentro e sei transformar essa leitura em código, modelo e produto que outra pessoa consegue usar.
 
-Trabalho na **Justoo Crédito Judicial Privado**, onde desenvolvo automações, análises de dados e ferramentas com IA para a operação de compra de créditos judiciais.
+Na **Justoo Crédito Judicial Privado**, sou responsável pela área de tecnologia e atuo como PO: criei as regras de negócio da operação de compra de créditos judiciais desde o início. Além de definir o produto, construo sozinha automações, análises de dados e ferramentas com IA, com desenvolvimento assistido por IA e Google Workspace.
 
 ### Como trabalho
 
@@ -48,7 +48,7 @@ lucianaemanuellelima@gmail.com
 
 I hold a law degree, moved through UX Design and Project Management, and now build data and AI solutions for real legal problems. I understand how court cases work from the inside and turn that knowledge into code, models and products other people can use.
 
-I work at **Justoo Crédito Judicial Privado**, a company that buys court-awarded credits, where I build automations, data analyses and AI tools for the operations team.
+At **Justoo Crédito Judicial Privado**, a company that buys court-awarded credits, I'm responsible for the technology area and act as Product Owner: I have designed the business rules of its operation since the beginning. Beyond defining the product, I build automations, data analyses and AI tools on my own, using AI-assisted development and Google Workspace.
 
 ### How I work
 
