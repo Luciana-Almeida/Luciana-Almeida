@@ -4,17 +4,25 @@
 
 ## Português
 
-**Dados e IA aplicados ao Direito** · Recife
+**Soluções de IA para operações jurídicas, da descoberta à produção** · Recife
 
-Sou formada em Direito, passei por UX Design e Gestão de Projetos e hoje construo soluções de dados e IA para problemas jurídicos reais. Entendo o processo judicial por dentro e sei transformar essa leitura em código, modelo e produto que outra pessoa consegue usar.
+Me formei em Direito, passei por UX Design e Gestão de Projetos e encontrei na tecnologia o lugar onde tudo isso se junta.
 
-Na **Justoo Crédito Judicial Privado**, sou responsável pela área de tecnologia e atuo como PO: criei as regras de negócio da operação de compra de créditos judiciais desde o início. Além de definir o produto, construo sozinha automações, análises de dados e ferramentas com IA, com desenvolvimento assistido por IA e Google Workspace.
+Hoje sou responsável pela área de tecnologia da **Justoo Crédito Judicial Privado** e atuo como PO. Na prática, converso com quem faz o trabalho, descubro onde ele trava e volto com uma solução que a equipe usa no dia a dia. Foi assim com a triagem de quase 1 milhão de publicações por dia e com a automação dos contratos de cessão.
 
-### Como trabalho
+Também desenhei a plataforma interna da empresa, hoje em desenvolvimento. Ouvi jurídico, comercial, back office e gestão, mapeei as jornadas, prototipei as telas e escrevi as regras de negócio, os requisitos, as permissões e os critérios de aceite. Para o time de desenvolvimento, criei mapas interativos que ligam cada tela à sua regra, e confiro se o que foi construído segue o que foi definido.
 
-- **De ponta a ponta:** do entendimento jurídico do problema ao dado, ao modelo e à ferramenta que a equipe usa no dia a dia, sem repasses entre áreas.
-- **Com agentes de IA:** uso Claude Code e skills próprias para planejar, implementar, testar e revisar. Os agentes multiplicam a execução e eu cuido da direção e da qualidade.
-- **Medindo antes de afirmar:** comparo cada solução com uma linha de base ou um gabarito separado antes de dizer que ela funciona.
+Construo com agentes de IA, e aprendi muito nesse processo. A minha parte é entender o problema, definir as regras, testar e decidir até onde a IA pode ir. No Direito, um prazo errado custa caro, então prefiro medir antes de afirmar e deixar a palavra final com uma pessoa.
+
+Agora estou me dedicando a programação, junto com as especializações em Deep Learning e Tech Lead, para ir mais fundo no código que coloco em produção.
+
+### O que eu faço
+
+- **Produto de IA:** descoberta com usuários, regras de negócio, requisitos (PRDs), histórias de usuário, critérios de aceite e priorização
+- **UX:** mapas de jornada, protótipos de telas, design system e handoff para o desenvolvimento
+- **Implantação:** do protótipo à produção, com integração por APIs e acompanhamento do uso
+- **Legal Ops:** automação de documentos, contratos, publicações e prazos
+- **Qualidade da IA:** avaliação com testes, regras auditáveis e revisão humana
 
 ### Projetos em destaque
 
@@ -35,7 +43,7 @@ Na **Justoo Crédito Judicial Privado**, sou responsável pela área de tecnolog
 
 ### Ferramentas
 
-Python · pandas · scikit-learn · PyTorch · TensorFlow/Keras · TypeScript · React · Next.js · Supabase · Google Apps Script · Gemini API · Google Colab
+Python · pandas · scikit-learn · PyTorch · TensorFlow/Keras · TypeScript · React · Next.js · Supabase · Google Apps Script · APIs REST · Google Cloud Run · DuckDB · Claude Code · Gemini API · Google Colab
 
 ### Contato
 
@@ -45,17 +53,25 @@ lucianaemanuellelima@gmail.com
 
 ## English
 
-**Data and AI for Law** · Recife, Brazil
+**AI solutions for legal operations, from discovery to production** · Recife, Brazil
 
-I hold a law degree, moved through UX Design and Project Management, and now build data and AI solutions for real legal problems. I understand how court cases work from the inside and turn that knowledge into code, models and products other people can use.
+I graduated in Law, moved through UX Design and Project Management, and found in technology the place where it all comes together.
 
-At **Justoo Crédito Judicial Privado**, a company that buys court-awarded credits, I'm responsible for the technology area and act as Product Owner: I have designed the business rules of its operation since the beginning. Beyond defining the product, I build automations, data analyses and AI tools on my own, using AI-assisted development and Google Workspace.
+Today I lead the technology area at **Justoo Crédito Judicial Privado**, a company that buys court-awarded credits, and act as its Product Owner. In practice, I talk to the people doing the work, find out where it gets stuck, and come back with something the team uses every day. That's how the triage of nearly 1 million daily court publications and the contract automation came about.
 
-### How I work
+I also designed the company's internal platform, now in development. I listened to the legal, sales, back office and management teams, mapped their journeys, prototyped the screens, and wrote the business rules, requirements, permissions and acceptance criteria. For the development team, I created interactive maps that link each screen to its rules, and I check that what gets built matches what was defined.
 
-- **End to end:** from understanding the legal problem to the data, the model and the tool the team uses every day, with no hand-offs between departments.
-- **With AI agents:** I use Claude Code and my own skills to plan, implement, test and review. The agents multiply execution; I own direction and quality.
-- **Measuring before claiming:** I compare every solution against a baseline or a held-out gold set before saying it works.
+I build with AI agents, and I've learned a lot along the way. My part is understanding the problem, setting the rules, testing, and deciding how far the AI can go. In law, a wrong deadline is expensive, so I measure before I claim and leave the final word to a person.
+
+I'm now focused on programming, alongside my graduate programs in Deep Learning and Tech Leadership, to go deeper into the code I put into production.
+
+### What I do
+
+- **AI product:** user discovery, business rules, requirements (PRDs), user stories, acceptance criteria and prioritization
+- **UX:** journey maps, screen prototypes, design system and developer handoff
+- **Deployment:** from prototype to production, with API integrations and post-launch follow-up
+- **Legal Ops:** document, contract, court notice and deadline automation
+- **AI quality:** evaluation with tests, auditable rules and human-in-the-loop review
 
 ### Featured projects
 
@@ -76,7 +92,7 @@ At **Justoo Crédito Judicial Privado**, a company that buys court-awarded credi
 
 ### Tools
 
-Python · pandas · scikit-learn · PyTorch · TensorFlow/Keras · TypeScript · React · Next.js · Supabase · Google Apps Script · Gemini API · Google Colab
+Python · pandas · scikit-learn · PyTorch · TensorFlow/Keras · TypeScript · React · Next.js · Supabase · Google Apps Script · REST APIs · Google Cloud Run · DuckDB · Claude Code · Gemini API · Google Colab
 
 ### Contact
 
