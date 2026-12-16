@@ -12,7 +12,7 @@ Hoje sou responsável pela área de tecnologia da **Justoo Crédito Judicial Pri
 
 Também desenhei a plataforma interna da empresa, hoje em desenvolvimento. Ouvi jurídico, comercial, back office e gestão, mapeei as jornadas, prototipei as telas e escrevi as regras de negócio, os requisitos, as permissões e os critérios de aceite. Para o time de desenvolvimento, criei mapas interativos que ligam cada tela à sua regra, e confiro se o que foi construído segue o que foi definido.
 
-Construo com agentes de IA, e aprendi muito nesse processo. A minha parte é entender o problema, definir as regras, testar e decidir até onde a IA pode ir. No Direito, um prazo errado custa caro, então prefiro medir antes de afirmar e deixar a palavra final com uma pessoa.
+Construo com agentes de IA e aprendi muito nesse processo! A minha parte é entender o problema, definir as regras, testar e decidir até onde a IA pode ir. No Direito, um prazo errado custa caro, então prefiro medir antes de afirmar e deixar a palavra final com uma pessoa.
 
 Agora estou me dedicando a programação, junto com as especializações em Deep Learning e Tech Lead, para ir mais fundo no código que coloco em produção.
 
