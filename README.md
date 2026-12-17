@@ -8,11 +8,11 @@
 
 Me formei em Direito, passei por UX Design e Gestão de Projetos e encontrei na tecnologia o lugar onde tudo isso se junta.
 
-Hoje sou responsável pela área de tecnologia da **Justoo Crédito Judicial Privado** e atuo como PO. Na prática, converso com quem faz o trabalho, descubro onde ele trava e volto com uma solução que a equipe usa no dia a dia. Foi assim com a triagem de quase 1 milhão de publicações por dia e com a automação dos contratos de cessão.
+Hoje sou responsável pela área de tecnologia da **Justoo Crédito Judicial Privado** e atuo como PO. Na prática, converso com quem faz o trabalho, descubro onde ele trava e desenvolvo com uma solução para a equipe usar no dia a dia. Foi assim com a triagem de quase 1 milhão de publicações por dia e com a automação dos contratos de cessão.
 
-Também desenhei a plataforma interna da empresa, hoje em desenvolvimento. Ouvi jurídico, comercial, back office e gestão, mapeei as jornadas, prototipei as telas e escrevi as regras de negócio, os requisitos, as permissões e os critérios de aceite. Para o time de desenvolvimento, criei mapas interativos que ligam cada tela à sua regra, e confiro se o que foi construído segue o que foi definido.
+Também desenhei a plataforma interna da empresa. Ouvi jurídico, comercial, back office e gestão, mapeei as jornadas, prototipei as telas e escrevi as regras de negócio, os requisitos, as permissões e os critérios de aceite. Para o time de desenvolvimento, criei mapas interativos que ligam cada tela à sua regra, e confiro se o que foi construído segue o que foi definido.
 
-Construo com agentes de IA e aprendi muito nesse processo! A minha parte é entender o problema, definir as regras, testar e decidir até onde a IA pode ir. No Direito, um prazo errado custa caro, então prefiro medir antes de afirmar e deixar a palavra final com uma pessoa.
+Construo com agentes de IA e aprendi muito nesse processo! A minha parte é entender o problema, definir as regras, testar e decidir até onde a IA pode ir. No Direito, um prazo errado custa caro, então prefiro usar IA como uma ferramenta que ajuda a criar soluções, testar e corrigir erros mais rápido e deixar as decisões comigo e meu time de desenvolvimento.
 
 Agora estou me dedicando a programação, junto com as especializações em Deep Learning e Tech Lead, para ir mais fundo no código que coloco em produção.
 
